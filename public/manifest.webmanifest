@@ -1,0 +1,25 @@
+{
+  "name": "Shred — 5-Day Split Tracker",
+  "short_name": "Shred",
+  "description": "Track your PPL + Upper/Lower workouts and see your consistency at a glance.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1f2a",
+  "theme_color": "#1a1f2a",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
